@@ -12,9 +12,9 @@ OP Perspective 为 Photoshop 绘画提供透视辅助线。2.0.3 先开放免费
 
 **当前版本：2.0.3 免费基础版。** [发布说明](https://github.com/xBADBRUSHx/OP-Perspective/releases/tag/v2.0.3)
 
-下载地址：[完整安装包](https://github.com/xBADBRUSHx/OP-Perspective/releases/download/v2.0.3/OP_Perspective_v2.0.3_Release_Bundle.zip)。
+下载地址：[百度网盘](https://pan.baidu.com/s/12BHWU4J6salSxRBgYDXV9w?pwd=56eq)，提取码：`56eq`。
 
-下载包包含安装器、安装说明、校验文件和独立的历史版本清理工具。
+下载包包含安装器、简短 TXT 说明、校验文件和独立的历史版本清理工具。
 
 安装前保存作品并关闭 Photoshop，完整解压下载包，再运行安装器并选择需要安装的 Photoshop。已经使用 2.x 的用户直接覆盖升级，跳过历史清理工具。卸载使用 Windows“已安装的应用”中的对应 OP Perspective 安装项，当前授权、设置和透视数据保留。
 
@@ -22,7 +22,7 @@ OP Perspective 为 Photoshop 绘画提供透视辅助线。2.0.3 先开放免费
 
 如果遇到问题，请提供 Windows／Photoshop 版本、操作步骤，以及截图或录屏，向作者反馈。
 
-完整 ZIP 的 SHA-256：`5B9102693930091ECF9A18C31AE031CC753D6C65AA024449772BDA1CCC8E6CEE`。
+完整 ZIP 的 SHA-256：`A805E4E325F46B24D84E57C42253447CC4ACDC2849F6E47CE7BEA4331EA7E1AD`。
 
 [官网产品页](https://badbrush.org/op-perspective/) · [使用指南](https://xbadbrushx.github.io/OP-Perspective/)
 
@@ -34,4 +34,4 @@ A later official same-generation installed release may open Pro acquisition. Ins
 
 ## Guide maintenance
 
-`index.html` mirrors the in-product `ui/control_panel/docs/Documentation_User_Guide.html`. Keep that guide as the source of truth; release downloads belong in GitHub Releases. This public repository contains user-facing documentation, not product source or private authorization infrastructure.
+`index.html` mirrors the in-product `ui/control_panel/docs/Documentation_User_Guide.html`. Keep that guide as the source of truth. Current installer downloads use the creator's Baidu Netdisk share; GitHub Releases retains version notes and checksums. This public repository contains user-facing documentation, not product source or private authorization infrastructure.
