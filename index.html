@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OP Perspective 使用指南</title>
-  <meta name="application-version" content="2.1.1">
+  <meta name="application-version" content="2.1.2">
   <style>
     :root { color-scheme: light; --paper: #fcfbf8; --ink: #25272b; --muted: #59616d; --line: #e5e4dd; --accent: #a44f18; }
     * { box-sizing: border-box; }
@@ -257,7 +257,7 @@
     <a class="nav-brand" href="#top">OP Perspective</a>
     <div id="navigation">
       <div class="nav-subtitle">
-        <span>使用指南 · 2.1.1</span>
+        <span>使用指南 · 2.1.2</span>
         <div class="language-switch" role="group" aria-label="语言">
           <button type="button" data-language-choice="zh" lang="zh-CN" aria-pressed="true">中文</button>
           <span aria-hidden="true">/</span>
@@ -272,7 +272,7 @@
   <div class="page">
     <main id="main">
       <h1>OP Perspective 使用指南</h1>
-      <p>Windows 64 位 · Photoshop 2019–2026</p>
+      <p>Windows 64 位 · Photoshop 2019–2027</p>
       <h2 id="walkthroughs">快速开始</h2>
       <h3 id="interface-surfaces" data-terms="饼菜单|反引号|波浪键|~|backtick|pie menu|grave">在画布上按反引号键</h3>
       <div class="keyboard"><kbd>Esc</kbd><span></span><kbd class="hot">&#96; ~</kbd><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><span>常见键盘上，反引号在 Esc 下方、数字 1 左侧。</span></div>
@@ -328,7 +328,7 @@
       <p class="caution">已装 1.x、Lite 或内部测试版 2.0.x？先备份旧资料，关闭 Photoshop 和 Blender。完整解压后，双击「清理工具」里的「一键清理.cmd」，允许管理员权限。工具会立即移除所有已识别的 OP Perspective 版本和共享组件。</p>
       <ol>
         <li>保存作品，关闭 Photoshop。更新 Blender 插件时也要关闭 Blender。</li>
-        <li>解压整个 ZIP，双击 OP_Perspective_Setup_v2.1.1_Release.exe。选择包含 Photoshop.exe 的文件夹。支持 Windows 版 Photoshop 2019–2026。</li>
+        <li>解压整个 ZIP，双击 OP_Perspective_Setup_v2.1.2_Release.exe。选择包含 Photoshop.exe 的文件夹。支持 Windows 版 Photoshop 2019–2027。</li>
         <li>用免费基础版，跳过两个附加组件即可。要写入图层或连接 Blender，勾选对应组件。以后可重跑同版安装器补装。</li>
         <li>启动 Photoshop，打开画稿，试试上面的<a href="#interface-surfaces">饼菜单</a>。</li>
       </ol>
@@ -804,10 +804,12 @@
           <tr><td>当前选择</td><td>Z → 选中物体 → PS。包含可见副本。只选空间线时，每条线生成一个形状图层。混选时合成一张像素图层。</td></tr>
           <tr><td>单个物体</td><td>按 T，点大纲该行的 PS。与「选中物体」一样，使用物体自己的透明度。</td></tr>
           <tr><td>全部可见物体</td><td>Z → 全局物体 → PS。按全局显隐和透明度，将可见物体、空间线和集合镜像合成一张像素图层。透视网格单独导入。</td></tr>
-          <tr id="output-guides" data-terms="透视线|导入透视线|写入透视线|输出透视线|import perspective lines"><td>透视线</td><td>透视视图 → 导入透视线。经典透视生成可编辑的直线形状，其他投影生成像素层。</td></tr>
+          <tr id="output-guides" data-terms="透视线|导入透视线|写入透视线|输出透视线|图层组|import perspective lines|grid group"><td>透视线</td><td>透视视图 → 导入透视线。每次导入都会在当前画布或画板顶层新建一个 OP Perspective Grid 图层组，保留之前的组。经典透视按线条类别生成可编辑的直线形状，其他投影生成一个像素层。</td></tr>
           <tr id="single-axis"><td>单轴直线</td><td>经典透视下进入自由网格，松开鼠标后按 X、Y 或 Z。</td></tr>
         </tbody></table>
       </div>
+      <p>只有一起写入的物体才会互相遮挡、产生相交线。只选一根门柱时，其他物体不会截断它。多选门柱和拱门时，按当前显示模式保留它们之间的遮挡。</p>
+      <p>在 Blender 编辑后回到 OP 的普通网格也能写入。仅供显示的模型不写入，也不会挡住图层里的线。</p>
       <p>新图层保留写入时的构图。改机位后需要重新写入。若结果不明确，先查 Photoshop 图层面板再重试。</p>
       <h2 id="11-blender">Blender 联动</h2>
       <p>需要 Pro。安装 Blender 联动组件后，在 Blender 偏好设置中启用 OP Perspective。相机联动支持 Blender 4.0+，交换场景需要 5.0+，共享修改器和绘画分层请用 5.3 正式版。</p>
@@ -1072,7 +1074,7 @@
       <h3 id="support-report">联系作者</h3>
       <p>请私下提供 OP 和 Photoshop 版本、操作步骤、发生时间、错误截图和报告编号。先检查日志中的私人路径。</p>
       <p>需要报告时，向作者获取问题报告工具，解压后运行 OP Perspective Report.exe。检查桌面生成的 ZIP 后再私下发送。工具不会自动上传。</p>
-      <p class="footer-note"><a href="https://github.com/xBADBRUSHx/OP-Perspective/releases">公开版本</a>　·　OP Perspective 2.1.1 Release</p>
+      <p class="footer-note"><a href="https://github.com/xBADBRUSHx/OP-Perspective/releases">公开版本</a>　·　OP Perspective 2.1.2 Release</p>
     </main>
   </div>
   <dialog aria-label="查看图片"><button type="button">关闭</button></dialog>
@@ -1103,7 +1105,7 @@
         "下方 · OP 透视模式": "Bottom · OP Perspective",
         "安装与更新": "Install and update",
         "保存作品，关闭 Photoshop。更新 Blender 插件时也要关闭 Blender。": "Save your work and close Photoshop. Close Blender too if updating its add-on.",
-        "解压整个 ZIP，双击 OP_Perspective_Setup_v2.1.1_Release.exe。选择包含 Photoshop.exe 的文件夹。支持 Windows 版 Photoshop 2019–2026。": "Extract the whole ZIP. Run OP_Perspective_Setup_v2.1.1_Release.exe and select the folder containing Photoshop.exe. Use Photoshop 2019–2026 for Windows.",
+        "解压整个 ZIP，双击 OP_Perspective_Setup_v2.1.2_Release.exe。选择包含 Photoshop.exe 的文件夹。支持 Windows 版 Photoshop 2019–2027。": "Extract the whole ZIP. Run OP_Perspective_Setup_v2.1.2_Release.exe and select the folder containing Photoshop.exe. Use Photoshop 2019–2027 for Windows.",
         "用免费基础版，跳过两个附加组件即可。要写入图层或连接 Blender，勾选对应组件。以后可重跑同版安装器补装。": "For Basic, skip both extras. For layer output or Blender, select the matching component. Rerun this installer to add either later.",
         "启动 Photoshop，打开画稿，试试上面的": "Start Photoshop, open a document and try the ",
         "饼菜单": "pie menu",
@@ -1299,9 +1301,11 @@
         "全部可见物体": "Visible scene",
         "Z → 全局物体 → PS。按全局显隐和透明度，将可见物体、空间线和集合镜像合成一张像素图层。透视网格单独导入。": "Z → Global Objects → PS. Visible objects, Spatial Lines and collection mirrors share one pixel layer with global visibility and opacity applied. Import the perspective grid separately.",
         "透视线": "Guides",
-        "透视视图 → 导入透视线。经典透视生成可编辑的直线形状，其他投影生成像素层。": "Perspective View → Import Perspective Lines. Classic creates editable line shapes. Other projections create pixels.",
+        "透视视图 → 导入透视线。每次导入都会在当前画布或画板顶层新建一个 OP Perspective Grid 图层组，保留之前的组。经典透视按线条类别生成可编辑的直线形状，其他投影生成一个像素层。": "Perspective View → Import Perspective Lines. Each import adds a new OP Perspective Grid group at the top level of the current canvas or artboard and keeps earlier groups intact. Classic creates editable line shapes by type. Other projections create one pixel layer.",
         "单轴直线": "One axis",
         "经典透视下进入自由网格，松开鼠标后按 X、Y 或 Z。": "In Classic, enter Free Grid. Release the mouse and press X, Y or Z.",
+        "只有一起写入的物体才会互相遮挡、产生相交线。只选一根门柱时，其他物体不会截断它。多选门柱和拱门时，按当前显示模式保留它们之间的遮挡。": "Only objects written together can occlude or intersect each other. Export one post to keep its lines clear of other objects. Select the posts and arch together to keep their mutual visibility in the current display mode.",
+        "在 Blender 编辑后回到 OP 的普通网格也能写入。仅供显示的模型不写入，也不会挡住图层里的线。": "You can also write ordinary meshes edited in Blender and returned to OP. Display-only models stay out of the layer and leave its lines unobstructed.",
         "新图层保留写入时的构图。改机位后需要重新写入。若结果不明确，先查 Photoshop 图层面板再重试。": "Layers keep the view at the time of writing. Send again after a camera change. If the result is unclear, check Layers before retrying.",
         "Blender 联动": "Blender integration",
         "方向": "Direction",
@@ -1397,7 +1401,7 @@
         "快速开始": "Quick start",
         "跳至正文": "Skip to article",
         "目录与搜索": "Contents & search",
-        "使用指南 · 2.1.1": "User guide · 2.1.1",
+        "使用指南 · 2.1.2": "User guide · 2.1.2",
         "搜索操作或快捷键": "Search tasks or shortcuts",
         "未找到相关操作": "No matching topics",
         "文档导航": "Guide navigation",
@@ -1407,7 +1411,7 @@
         "查看图片": "View image",
         "关闭": "Close",
         "放大": "Enlarge",
-        "Windows 64 位 · Photoshop 2019–2026": "Windows 64-bit · Photoshop 2019–2026",
+        "Windows 64 位 · Photoshop 2019–2027": "Windows 64-bit · Photoshop 2019–2027",
         "透视匹配": "Camera Match",
         "轻按": "Tap",
         "再点选，或按住、指向、松键。移回中心松键可取消。": "and click an item. Or hold the key, point and release. Return to the center to cancel.",
